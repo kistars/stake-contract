@@ -309,7 +309,7 @@ contract MetaNodeStake is Initializable, UUPSUpgradeable, PausableUpgradeable, A
     /**
      * @notice Update the given pool's info (minDepositAmount and unstakeLockedBlocks). Can only be called by admin.
      */
-    function updatePool(uint256 _pid, uint256 _minDepositAmount, uint256 _unstakeLockedBlocks)
+    function updatePoolFields(uint256 _pid, uint256 _minDepositAmount, uint256 _unstakeLockedBlocks)
         public
         onlyRole(ADMIN_ROLE)
         checkPid(_pid)
